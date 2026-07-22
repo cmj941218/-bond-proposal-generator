@@ -115,9 +115,10 @@ app.post("/generate", upload.single("file"), async (req, res) => {
     const dataUri = `data:application/vnd.openxmlformats-officedocument.wordprocessingml.document;base64,${b64}`;
 
     const downloadBar = `
-      <div style="position:sticky;top:0;z-index:10;background:#0f2c4c;color:#fff;padding:10px 16px;display:flex;gap:12px;align-items:center;justify-content:center;font-family:sans-serif;font-size:13px;flex-wrap:wrap;">
+      <div id="downloadBar" style="position:sticky;top:0;z-index:10;background:#0f2c4c;color:#fff;padding:10px 16px;display:flex;gap:12px;align-items:center;justify-content:center;font-family:sans-serif;font-size:13px;flex-wrap:wrap;">
         <span>자동 생성된 제안서입니다.</span>
         <a download="${escapeHtml(filename)}.docx" href="${dataUri}" style="color:#fff;background:#b8893f;padding:6px 14px;border-radius:20px;text-decoration:none;font-weight:600;">워드 파일 다운로드</a>
+        <button onclick="window.print()" style="color:#0f2c4c;background:#fff;border:none;padding:6px 14px;border-radius:20px;font-weight:600;cursor:pointer;">PDF로 저장 / 인쇄</button>
         <a href="/" style="color:#cfe0f5;text-decoration:underline;">새로 만들기</a>
       </div>`;
 
