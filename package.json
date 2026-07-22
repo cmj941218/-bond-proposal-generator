@@ -1,0 +1,19 @@
+{
+  "name": "bond-proposal-app",
+  "version": "1.0.0",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "docx": "^9.0.2",
+    "esbuild": "^0.28.1",
+    "express": "^4.19.2",
+    "form-data": "^4.0.6",
+    "multer": "^2.2.0",
+    "serverless-http": "^3.2.0",
+    "xlsx": "^0.18.5"
+  }
+}
